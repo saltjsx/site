@@ -98,6 +98,29 @@ export function Navbar() {
         </Link>
       </motion.div>
 
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.4, delay: 0.42, ease }}
+        className="flex items-center border-r border-border"
+      >
+        <a
+          href="https://whirl.chat"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex h-full items-center gap-2 px-5 py-3 text-sm lowercase tracking-wide text-foreground transition-colors hover:bg-[#0c50ff] hover:text-[#eeeeee]"
+        >
+          <Image
+            src="/whirl.svg"
+            alt="Whirl"
+            width={18}
+            height={18}
+            className="dark:invert"
+          />
+          whirl
+        </a>
+      </motion.div>
+
       <motion.button
         type="button"
         aria-label="Toggle theme"

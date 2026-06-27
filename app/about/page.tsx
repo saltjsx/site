@@ -31,6 +31,26 @@ export default function About() {
         </p>
 
         <p>
+          i&apos;m working on{" "}
+          <a
+            href="https://whirl.chat"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 align-middle border-b border-[#0c50ff] text-[#0c50ff] transition-colors hover:bg-[#0c50ff] hover:text-[#eeeeee]"
+          >
+            <Image
+              src="/whirl.svg"
+              alt=""
+              width={20}
+              height={20}
+              className="inline-block dark:invert"
+            />
+            whirl
+          </a>{" "}
+          right now
+        </p>
+
+        <p>
           prev. cto of{" "}
           <a
             href="https://clovrlabs.co"
